@@ -1,0 +1,19 @@
+RECURSOS DOCENTES · MIGUEL GONZÁLEZ-MOHÍNO SÁNCHEZ
+Material de práctica original. Casos ficticios.
+
+1. Punto muerto
+Costes fijos: 12.000 €. Precio: 45 €. Coste variable: 25 €.
+a) Calcula el punto muerto. b) Calcula el beneficio con 800 unidades.
+Solución: 600 unidades; beneficio 4.000 €.
+
+2. Internacionalización
+Una pyme aceitera planea exportar. Define mercado objetivo, canal, precio y promoción. Determina indicadores y riesgos.
+
+3. Gestión del conocimiento
+Un hotel experimenta rotación. Identifica conocimiento crítico, crea rutinas de documentación y socialización, y diseña métricas.
+
+4. IA responsable
+Contrasta fuentes, protege datos, documenta las herramientas utilizadas y respeta las normas de evaluación.
+
+5. TFG/TFM
+Delimita la pregunta, revisa literatura, justifica método, analiza resultados y revisa referencias.
