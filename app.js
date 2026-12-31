@@ -36,7 +36,8 @@ const career=[
 ['01/10/2026','Ponente PAU · Empresa y Diseño de Modelos de Negocio','University entrance examination (PAU) subject coordinator','Curso 2026/27 · Universidad de Córdoba. Declaración responsable a efectos del nombramiento firmada el 07/10/2026.','2026/27 academic year · University of Córdoba. Appointment-related declaration signed on 7 October 2026.'],
 ['27/10/2026','Acreditación a Profesor Titular','Accreditation for Associate Professorship','ANECA.','ANECA.'],
 ['Actualidad','Miembro de la Unidad de Garantía de Calidad (UGC) del MUPES','Member of the MUPES Quality Assurance Unit','Máster Universitario en Profesorado · Universidad de Córdoba.','Master’s in Secondary Education Teaching · University of Córdoba.'],
-['29/10/2024–actualidad','Universidad de Córdoba · Profesor Permanente Laboral','University of Córdoba · Permanent Lecturer','Área de Organización de Empresas. Profesor Ayudante Doctor (29/10/2024–22/11/2026); Profesor Permanente Laboral desde 23/11/2026.','Business Organization. Assistant Professor (29 October 2024–22 November 2026); Permanent Lecturer since 23 November 2026.']];
+['29/10/2024–22/11/2026','Profesor Ayudante Doctor · Universidad de Córdoba','Assistant Professor · University of Córdoba','Área de Organización de Empresas.','Business Organization.'],
+['23/11/2026–actualidad','Profesor Permanente Laboral · Universidad de Córdoba','Permanent Lecturer · University of Córdoba','Área de Organización de Empresas.','Business Organization.']];
 const timeline=()=>interactiveTimeline();
 const research=[
 ['Gestión del conocimiento y liderazgo','Knowledge management and leadership','Estudio del liderazgo orientado al conocimiento, la coordinación, los sistemas de memoria transactiva y su relación con el conflicto y la innovación.','Research on knowledge-oriented leadership, coordination, transactive memory systems, conflict and innovation.'],
