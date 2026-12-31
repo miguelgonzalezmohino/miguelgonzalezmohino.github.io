@@ -39,8 +39,6 @@ const subTabs={
 };
 const legacyTabs={premios:['trayectoria','premios'],recursos:['docencia','recursos']};
 const academicVideos=[
- ['MTxB7Dbz5QA','Edpuzzle como instrumento de evaluación','Edpuzzle as an assessment tool','INNDOC 2023','docencia','Aplicación del vídeo interactivo a la evaluación del aprendizaje.','Interactive video applied to learning assessment.'],
- ['B6GcryRSJjw','Instagram como herramienta educativa','Instagram as an educational tool','INNDOC 2023','docencia','Redes sociales y metodologías de aprendizaje en la educación universitaria.','Social media and learning methodologies in higher education.'],
  ['BrzQ6UDBFEE','Bodegas Robles · Cátedra de Internacionalización UCO','Bodegas Robles · UCO Internationalisation Chair','Universidad de Córdoba','transferencia','Internacionalización y actividad empresarial: el caso de Bodegas Robles.','Internationalisation and business activity: the Bodegas Robles case.'],
  ['v0j6dBb_Hdw','Explorando la inteligencia artificial con Synthesia: aprendizaje basado en avatares','Exploring AI with Synthesia: avatar-based learning','Innovación docente','docencia','Uso de avatares y herramientas de IA para potenciar el aprendizaje.','Using avatars and AI tools to support learning.'],
  ['8lfwjG5RvtM','Cine y economía','Cinema and economics','INNDOC 2024','docencia','El cine como recurso educativo para la enseñanza de economía.','Cinema as an educational resource for economics teaching.'],
